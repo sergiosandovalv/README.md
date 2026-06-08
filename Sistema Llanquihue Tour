@@ -1,0 +1,53 @@
+#### Sistema Llanquihue Tour ####
+
+## Descripción:
+
+Sistema desarrollado en Java utilizando Programación Orientada a Objetos (POO) para representar la información de las personas involucradas en la empresa Llanquihue Tour.
+
+El proyecto implementa conceptos fundamentales de POO como encapsulamiento, herencia, composición y sobrescritura de métodos.
+
+## Estructura del Proyecto
+
+### Paquete model
+
+-Persona: clase base que almacena la información común de las personas.
+-Cliente: hereda de Persona y representa a los clientes de la empresa.
+-GuiaTuristico: hereda de Persona y representa a los guías turísticos.
+-Direccion: clase utilizada mediante composición para almacenar la dirección de un cliente.
+
+
+### Paquete app
+-Main: clase principal encargada de crear los objetos y probar el funcionamiento del sistema.
+
+## Conceptos de Programación Orientada a Objetos Aplicados
+
+### Encapsulamiento
+
+Los atributos fueron declarados como privados y se accede a ellos mediante métodos getter y setter.
+
+### Herencia
+
+Las clases Cliente y GuiaTuristico heredan de la clase Persona.
+
+### Composición
+
+La clase Cliente contiene un objeto de tipo Direccion.
+
+### Sobrescritura de métodos
+
+Se sobrescribió el método toString() para mostrar la información de los objetos de forma legible.
+
+## Ejecución
+
+Al ejecutar la clase Main se crean instancias de:
+
+2 clientes
+2 direcciones
+1 guía turístico
+
+Posteriormente se muestran sus datos por consola utilizando los métodos toString().
+
+## Autor
+
+Sergio Sandoval Valenzuela
+
